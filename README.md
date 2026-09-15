@@ -1,1 +1,1 @@
-# polymer-clay-jewelry-shop-
+# polymer-clay-jewelry-shop
