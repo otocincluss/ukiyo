@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ukiyo · Choose a piece</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="builder.js"></script>
+</head>
+<body>
+<header><strong>Ukiyo</strong><span>Handmade clay jewelry</span></header>
+<main>
+    <p class="label">Custom jewelry</p>
+    <h1>Choose your piece</h1>
+    <p class="intro" id="hint">Select a type of jewelry to see which details you can customize.</p>
+    <fieldset aria-describedby="hint">
+        <legend>Jewelry type</legend>
+        <label>
+            <input type="radio" name="piece" value="pendant" checked>
+            <svg viewBox="0 0 80 80" aria-hidden="true">
+                <path d="M15 6 Q26 28 39 34 M65 6 Q54 28 41 34"/>
+                <ellipse cx="40" cy="36" rx="3" ry="5"/>
+                <circle cx="40" cy="55" r="15"/><path d="M30 55a10 10 0 0 1 8-10"/>
+            </svg>
+            Pendant
+        </label>
+        <label>
+            <input type="radio" name="piece" value="brooch">
+            <svg viewBox="0 0 80 80" aria-hidden="true">
+                <circle cx="40" cy="40" r="22"/><circle cx="40" cy="40" r="17"/>
+                <path d="M24 47 57 33 M14 51l5-2 M61 31l10-4-9 8"/>
+                <circle cx="13" cy="51.5" r="2.5"/>
+            </svg>
+            Brooch
+        </label>
+        <label>
+            <input type="radio" name="piece" value="earrings">
+            <svg viewBox="0 0 80 80" aria-hidden="true">
+                <path d="M31 22a7 8 0 1 0-14 0c0 8 9 8 9 14 M63 22a7 8 0 1 0-14 0c0 8 9 8 9 14"/>
+                <circle cx="26" cy="39" r="3"/><circle cx="58" cy="39" r="3"/>
+                <circle cx="26" cy="54" r="12"/><circle cx="58" cy="54" r="12"/>
+            </svg>
+            Earrings
+        </label>
+        <label>
+            <input type="radio" name="piece" value="ring">
+            <svg viewBox="0 0 80 80" aria-hidden="true">
+                <path d="M31 29a20 20 0 1 0 18 0 M33 33a16 16 0 1 0 14 0"/>
+                <circle cx="40" cy="22" r="12"/><path d="M33 22a7 7 0 0 1 6-7"/>
+            </svg>
+            Ring
+        </label>
+    </fieldset>
+    <section aria-live="polite" aria-atomic="true">
+        <div>
+            <p class="label">Your selection</p>
+            <h2 id="name">Pendant</h2>
+        </div>
+        <dl>
+            <div><dt>Design collection</dt><dd id="group"></dd></div>
+            <div><dt>Base shape</dt><dd id="shape"></dd></div>
+            <div><dt>Base color</dt><dd>Customizable</dd></div>
+            <div><dt>Color palette</dt><dd>Preset palettes</dd></div>
+            <div id="cord"><dt>Cord color</dt><dd>Customizable</dd></div>
+        </dl>
+    </section>
+</main>
+<footer>
+    <span>Ukiyo · Local preview</span>
+    <div id="check"><output id="status"></output><button type="button">Check MySQL</button></div>
+</footer>
+</body>
+</html>
