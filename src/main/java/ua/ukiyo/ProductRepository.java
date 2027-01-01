@@ -34,7 +34,7 @@ public class ProductRepository {
                     rs.getString("type_name"),
                     rs.getString("name"),
                     rs.getString("description"),
-                    rs.getDouble("price"),
+                    rs.getInt("price"),
                     rs.getString("image_path")
             );
 
@@ -51,5 +51,14 @@ public class ProductRepository {
                 productMapper,
                 typeId
         );
+    }
+    public Integer findPriceById(int productId) {
+        List<Integer> prices = jdbc.query(
+                "SELECT price FROM products WHERE id = ?",
+                (rs, rowNum) -> rs.getInt("price"),
+                productId
+        );
+
+        return prices.isEmpty() ? null : prices.get(0);
     }
 }
